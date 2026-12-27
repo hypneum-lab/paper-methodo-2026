@@ -60,3 +60,7 @@ co-author of a publication or as a co-author of a commit.
 ## License
 
 Text and figures: CC BY 4.0. Code snippets: MIT.
+
+## Agent handoff
+
+See the [agent handoff](docs/hypneum-agent-handoff-2026-12-27.md) for process-level conclusions and rules for dated case-study updates.
