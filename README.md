@@ -1,45 +1,46 @@
 # Freeze, guard, null, amend
 
-Working repository for the Hypneum Lab methods note:
+A working draft from Hypneum Lab.
 
 > *Freeze, guard, null, amend: what a one-person open lab learned from
 > preregistering computational experiments with AI-agent assistance.*
 
-Target: arXiv (cs.LG, cross-listed stat.ME) before 2026-12-15, then the
-Journal of Trial and Error (JOTE) in January 2027.
+![Methods note · Frozen record / Dated amendment. What was known when the original decision was made?](docs/assets/hypneum-overview.svg)
 
-## Layout
+[Follow a case from the freeze to the correction](docs/hypneum-agent-handoff-2026-12-27.md)
 
-- `docs/plan-2026-10-31.md` — detailed plan validated by the PI on 2026-10-31 (French).
-- `docs/plan-2026-10-31-v2.md` — second, independent plan drafted the same day from fresh clones of the five repos (French); open questions for the PI at the end.
-- `paper/manuscript.md` — manuscript skeleton (English); every planned paragraph carries a `TODO:` line.
-- `paper/figures/`, `paper/tables/` — to come.
+## Status and scope
 
-## Scope
+The manuscript is a working draft. Its header records the original
+arXiv target (cs.LG, cross-listed stat.ME) and the later Journal of Trial
+and Error target. These were the targets at the time. The dates do not document a submission.
 
-The note describes an executable preregistration chain (annotated tag +
-SHA-256 manifest + Software Heritage identifier, launch guards, calibrated
-paired nulls, dated amendments), its cost, its observed failure modes and
-the full set of errata it produced. It makes no scientific claim about the
-experiments themselves.
+The note follows a preregistration chain through its implementation,
+costs, failures and errata. The case-study window is 2026-10-30 00:00
+to 2026-10-31 12:00 CET. For M5, the corrected plan covers 50/96
+configurations and awaits an instrumented rerun. The manuscript still
+says “FAILED (50/60)”. That count conflicts with the plan and needs a
+correction. The examples do not establish their scientific hypotheses.
 
-## Case-study rule
+## Files and evidence
 
-All preregistered verdicts rendered between 2026-10-30 00:00 CET and
-2026-10-31 12:00 CET, without exception: M5 certify (FAILED), NH-01
-(partial replication: same-host provenance rerun with identical
-non-timing cell values, "not computable" at m = 0.30, headline ratio
-3.86 with J_ii = 0 and 1.90 with the diagonal kept),
-NH-03 deferred
-(recency survives) and the Lie/Strang declared deviation.
+- [`paper/manuscript.md`](paper/manuscript.md) — English working draft.
+  Remaining `TODO:` markers identify unfinished sections and captions.
+- [`docs/plan-2026-10-31.md`](docs/plan-2026-10-31.md) — detailed plan
+  validated by the PI on 2026-10-31 (French).
+- [`docs/plan-2026-10-31-v2.md`](docs/plan-2026-10-31-v2.md) — independent
+  review plan from that date, with corrections and open questions (French).
+- [`paper/figures/`](paper/figures/) and [`paper/tables/`](paper/tables/)
+  — figure and table locations.
+
+The plans link to the source records for each example. Check those
+records before citing a number or verdict. The v2 plan corrects the
+M5 description above.
 
 ## Authorship and tooling
 
-Author: Clément Saillant (Hypneum Lab). The note names every agent used in
-the programme (models, versions, sessions and their roles); see the
-manuscript's human-agent setup section.
-
-## AI assistance (transparency)
+Author: Clément Saillant (Hypneum Lab). The manuscript's human-agent
+setup section lists the agents and their roles.
 
 This repository is developed by a one-person lab with AI assistants
 used as tools, never as authors:
@@ -60,3 +61,7 @@ co-author of a publication or as a co-author of a commit.
 ## License
 
 Text and figures: CC BY 4.0. Code snippets: MIT.
+
+## Agent handoff
+
+See the [agent handoff](docs/hypneum-agent-handoff-2026-12-27.md) for process-level conclusions and rules for dated case-study updates.
