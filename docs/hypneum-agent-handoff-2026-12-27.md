@@ -1,17 +1,29 @@
 # Agent handoff for the methods note
 
-This repository documents research process and preregistration practice. It does not validate the scientific findings of its case studies. Read the dated plan, current manuscript, and case-study source records before changing a summary.
+This repository records the research process and preregistration practice. Before updating a summary, check the dated plan, manuscript and source records. The case studies do not validate their own scientific findings.
 
 ## Evidence and timeline
 
-Keep the original 2026-10-30 to 2026-10-31 case-study window and the already recorded verdicts as historical snapshots. Later corrections, replications, or hardware checks belong in a dated update with a link to their source; do not silently replace what was known at the case-study date. In particular, keep the submitted NH-01 package distinct from its post-freeze diagonal ablation, and keep pilot, internal replication, hardware qualification, and confirmatory evidence distinct.
+Keep the 2026-10-30 to 2026-10-31 case-study window and its verdicts as dated records. Put later corrections, replications and hardware checks in dated updates with source links. Keep the submitted NH-01 package separate from the post-freeze diagonal ablation. Label pilots, internal replications, hardware checks and confirmatory runs by their actual status.
 
 ## Method claims worth carrying forward
 
 - Put the independent unit, target population, null, success threshold, exclusions, and multiplicity rule in the plan before outcomes are read.
-- A manifest or timestamp supports provenance; it does not by itself establish validity, successful execution, or confirmatory status.
-- A computational proof or exact replay covers only its stated implementation and assumptions. It does not establish transfer to a learned reader or another substrate.
-- Report CPU time, wall time, energy rail and attribution scope separately. A benchmark on an accelerator must include strict numerical comparison and an actual device trace when claiming device placement.
-- Record automated and human review as different processes. A second model's agreement is useful criticism, not independent empirical confirmation or peer review.
+- A manifest or timestamp records provenance. It does not show that a run succeeded or confirm a result.
+- A proof or exact replay covers its stated implementation and assumptions. Test a learned reader or a second substrate separately.
+- Report CPU time, wall time and the measured energy rail separately. For accelerator claims, record the device trace and numerical comparison.
+- Record model review and human review separately. Agreement between models does not confirm the experiment or count as peer review.
 
-Keep this note's guidance subordinate to the dated manuscript and case-study ledger. Do not infer publication readiness or a new roadmap decision from the existence of a reproducible artifact alone.
+Use the dated manuscript and case-study ledger for the historical record. A reproducible artifact alone does not decide publication readiness or the roadmap.
+
+## Reading guide · 2026-12-28
+
+```mermaid
+flowchart TD
+    A["Review a case study"] --> B["Original record"]
+    A --> C["Later correction"]
+    B --> D["Check the preregistered endpoint"]
+    C --> E["Preserve its date and scope"]
+```
+
+[Back to the README](../README.md) · [Logo (SVG)](assets/hypneum-logo.svg)

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="304" viewBox="0 0 1040 304" role="img" aria-labelledby="title description">
+  <title id="title">Hypneum Lab · Methods note</title>
+  <desc id="description">Frozen record. Dated amendment. What was known when the original decision was made?</desc>
+  <rect x="1" y="1" width="1038" height="302" rx="22" fill="#fbfcfe" stroke="#cdd7de" stroke-width="2"/>
+  <g transform="translate(31 34) scale(1.28)"><rect width="128" height="128" rx="30" fill="#372649"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#f7fbff" d="M28 18H72L100 46V110H28Z"/>
+    <path d="M72 18V46H100M45 51H57" stroke="#372649" stroke-width="8"/>
+    <path d="M45 76 58 89 85 61" stroke="#372649" stroke-width="10"/>
+    <path d="M78 14V40H104Z" fill="#e7afff"/>
+  </g></g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="231" y="61" fill="#6b3684" font-size="21" letter-spacing="1.7" font-weight="bold">HYPNEUM LAB</text>
+    <text x="229" y="117" fill="#12293d" font-size="42" font-weight="bold">Methods note</text>
+    <g font-size="27" fill="#12293d">
+      <circle cx="242" cy="171" r="8" fill="#6b3684"/><text x="263" y="180">Frozen record</text>
+      <rect x="611" y="163" width="16" height="16" rx="3" fill="#6b3684"/><text x="640" y="180">Dated amendment</text>
+    </g>
+    <path d="M32 218 H1008" stroke="#cdd7de" stroke-width="1.5"/>
+    <text x="34" y="268" font-size="25" fill="#19344a">What was known when the original decision was made?</text>
+  </g>
+</svg>
