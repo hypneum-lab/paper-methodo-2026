@@ -4,6 +4,11 @@ This repository records the research process and preregistration practice. Befor
 
 ## Evidence and timeline
 
+**M5 correction, 2026-12-30.** Keep [the original failed verdict](../paper/manuscript.md#51-m5-certification-failed-5060).
+All 96 configurations were present. The criterion required 60/60
+certifications at γ ≤ 30 and obtained 50/60. Keep the 1 November
+larger-budget snapshot separate from the October decision.
+
 Keep the 2026-10-30 to 2026-10-31 case-study window and its verdicts as dated records. Put later corrections, replications and hardware checks in dated updates with source links. Keep the submitted NH-01 package separate from the post-freeze diagonal ablation. Label pilots, internal replications, hardware checks and confirmatory runs by their actual status.
 
 ## Method claims worth carrying forward

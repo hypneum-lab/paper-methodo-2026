@@ -17,10 +17,14 @@ and Error target. These were the targets at the time. The dates do not document 
 
 The note follows a preregistration chain through its implementation,
 costs, failures and errata. The case-study window is 2026-10-30 00:00
-to 2026-10-31 12:00 CET. For M5, the corrected plan covers 50/96
-configurations and awaits an instrumented rerun. The manuscript still
-says “FAILED (50/60)”. That count conflicts with the plan and needs a
-correction. The examples do not establish their scientific hypotheses.
+to 2026-10-31 12:00 CET. The examples do not establish their scientific
+hypotheses.
+
+**M5 failed its primary criterion (50/60).** The final pool contains all
+96 configurations. The rule required three converged steps in every one
+of the 60 primary cases. Ten lacked certification. The other 36 cases
+were descriptive stress tests. [Section 5.1](paper/manuscript.md#51-m5-certification-failed-5060)
+links the rule, the pooled records and the separate larger-budget replay.
 
 ## Files and evidence
 
@@ -33,9 +37,10 @@ correction. The examples do not establish their scientific hypotheses.
 - [`paper/figures/`](paper/figures/) and [`paper/tables/`](paper/tables/)
   — figure and table locations.
 
-The plans link to the source records for each example. Check those
-records before citing a number or verdict. The v2 plan corrects the
-M5 description above.
+**Correction, 2026-12-30.** The [previous README](https://github.com/hypneum-lab/paper-methodo-2026/blob/e59f60b652b9063eb52a9b617d8286c0f6bb7b07/README.md) repeated a partial
+file count from the second plan. It omitted 46 records from before
+the restart. The manuscript's original M5 verdict was correct. The
+secondary replay did not reopen that decision.
 
 ## Authorship and tooling
 

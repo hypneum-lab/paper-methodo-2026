@@ -28,7 +28,7 @@ TODO: the execution boundary (development ≤ 1 M pair-steps vs registered ≥ 5
 TODO: what the guards do not cover (synchronisation, archive, evaluation path) — one observed failure.
 ### 3.3 Calibrated and paired nulls
 TODO: the max-then-median statistic and why a fixed threshold fails under H0; the sign-flip paired null on saved outcomes (B = 20 000).
-TODO: reading rules fixed before data (M5), controls that cannot fail (shrink at T = 0, `n_received: 0`).
+TODO: reading rules fixed before primary outcomes (M5, §5.1), controls that cannot fail (shrink at T = 0, `n_received: 0`).
 ### 3.4 Dated amendments
 TODO: amendment as the only legal path after a freeze; examples (Bonferroni cycle 3, E1-small tuning, N10-C bis, ActionSense v0.7, NH-81).
 TODO: Figure 1 — the chain, with the steps reserved to the investigator (signature, tag, SWH request).
@@ -46,8 +46,38 @@ TODO: the invariant — no past artefact edited; old PDFs kept in tags; Zenodo v
 
 ## 5. Four case studies from one thirty-six-hour window (30–31 October 2026)
 TODO: selection rule stated before writing — every preregistered verdict returned between 2026-10-30 00:00 and 2026-10-31 12:00 CET, no exception.
-### 5.1 A negative verdict: M5 certification rule, FAILED (50/60)
-TODO: rule fixed before any γ ≤ 30 datum; counts per γ; invariants intact; reading (solver budget, not scheme); secondary rerun.
+
+### 5.1 M5 certification failed (50/60)
+
+M5 tested whether an implicit JKO solver could certify three successive
+steps in **every** primary configuration at the original numerical
+budgets. The [reading rule](https://github.com/hypneum-lab/kiki-flow-research/blob/f2f146e618501f63b99fce1bd1396402355b6eca/docs/prereg/2026-10-30-m5-certify-reading-rule.md)
+was fixed on 30 October 2026 before any result at γ ≤ 30. Thirteen
+stress cases at γ = 70 or 100 had already been computed. A configuration
+needed exactly three recorded steps, each marked `converged`. One
+uncertified configuration was sufficient for failure.
+
+The [pooled records](https://github.com/hypneum-lab/kiki-flow-research/blob/31d401c20bd575c0abdd0ac30bbe7e087ae830b7/results/implicit_jko_certified_2026_10_27/m5_pooled_20261030/PROVENANCE.txt)
+cover all 96 configurations exactly once. At γ = 0, 5, 10, 20 and 30,
+the solver (`31feab6`) certified 12, 12, 11, 10 and 5 of the 12 cases at each
+level. The [primary verdict](https://github.com/hypneum-lab/kiki-flow-research/blob/31d401c20bd575c0abdd0ac30bbe7e087ae830b7/docs/results/2026-10-30-m5-certify-verdict.md)
+was **FAILED (50/60)**. Four cases reached the outer iteration limit,
+four failed an inner solve and two failed the line search. The 7/36
+certified stress cases at γ ≥ 50 were descriptive.
+
+On all 219 computed steps, free energy decreased and the final objective
+was at most the explicit candidate's objective. A decision based on
+these two checks would have missed the ten primary failures. Neither
+check establishes stationarity. Failure to obtain a certificate under
+these budgets does not establish divergence of the mathematical scheme.
+
+**Follow-up outside the case-study window.** The [1 November snapshot](https://github.com/hypneum-lab/kiki-flow-research/blob/33a0a19197abdd7e5a03c0938e7e82c58ddf124c/results/m5_secondary_2026_10_30/ANALYSIS.md)
+recorded 38 completed replays of the 39 uncertified configurations.
+With larger iteration budgets and unchanged tolerances, 4/10 primary
+and 6/28 completed stress cases were certified. One stress case was
+unresolved in the snapshot. This descriptive comparison leaves the
+original verdict unchanged.
+
 ### 5.2 A partial replication with a convention-dependent headline: NH-01
 NH-01 is a partial replication of the dreaming Hopfield network of Fachechi, Agliari and Barra: an independent NumPy implementation reproduces the qualitative claims numerically at finite size (N up to 1 000), not the replica-symmetric capacity curve. The provenance rerun from a clean clone at the tagged commit, on the original host, gave identical non-timing cell values (29 640/29 640 cells, every field except `task_seconds`); on another platform (aarch64) the runs differ from the reference by at most 3.759e-12 and read "reproduced" only under a cross-platform tolerance of 1e-10 amended post hoc (rescience-nh01, amendment of 2026-11-04; the strict 1e-12 criterion still applies on the same host); the preregistered verdict is confirmed at m = 0 and m = 0.15, and at m = 0.30 the denominator of the ratio is ≈ 0, so that stratum is "not computable", never "44×".
 

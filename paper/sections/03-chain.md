@@ -217,11 +217,12 @@ tag from the GitHub events feed (`github_push_time`), because the
 amendment convention of the lab is that a document is dated by the push
 time of its first commit, not by the author date.
 
-Only nerve-wml has a guard of this kind. kiki-flow-research has a
-reading rule fixed before any result existed (the M5 rule of
-2026-10-30, "one uncertified configuration in this stratum makes the
-primary verdict `failed`"), which is a guard on the reading, not on the
-launch. bouba_sens, dream-of-kiki and micro-kiki have no launch guard:
+Only nerve-wml has a guard of this kind. For kiki-flow-research, the
+[M5 rule](../manuscript.md#51-m5-certification-failed-5060) of
+2026-10-30 governed interpretation. The run had already produced 13
+stress cases, all outside the primary stratum. No primary result existed
+when the rule was fixed. A single uncertified primary configuration
+would fail the test. bouba_sens, dream-of-kiki and micro-kiki have no launch guard:
 their freezes are enforced by the PI reading the tag before typing the
 command.
 

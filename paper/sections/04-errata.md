@@ -34,7 +34,7 @@ not finished on 2026-10-31.
 | 8 | kiki-flow-research | 2026-10-24 | the Zenodo record 19666756 was the lab's archived release | wrong record exposed publicly | audit | `ERRATUM.md` §6; records 23619954 and 23636477 | n/r | no |
 | 9 | kiki-flow-research | 2026-10-27 | the "rigorous path" was a JKO step | identification error between a proximal step and a JKO step | agent review | `ERRATUM.md` §12 | n/r | no |
 | 10 | kiki-flow-research | 2026-10-27 | the strong-Turing claim (dissipative slow step) held for γ ≥ 10 | the slow step is not dissipative at γ ≥ 10; claim withdrawn | replication under tag `prereg-turing-strong-20261026` | `ERRATUM.md` §14; `docs/prereg/2026-10-26-turing-strong-excess.md` | one registered run | no |
-| 11 | kiki-flow-research | 2026-10-29 | PR #50 closed the implicit-default issue | insufficient fix; status PROPOSED | agent review | `ERRATUM.md` §15–16 | n/r | **yes** |
+| 11 | kiki-flow-research | 2026-10-29 | PR #50 closed the implicit-default issue | PR #51 merged the replacement. [M5 failed on 30 October](../manuscript.md#51-m5-certification-failed-5060) | agent review | `ERRATUM.md` §15–16 | n/r | **yes** |
 | 12 | micro-kiki | 2026-10-25 | 0.032 mJ per token and 91.6× energy ratio were measured on the target | analytical estimate presented as a measurement | external review | `docs/ERRATA.md` E-01; measurement is NH-81 (issue #14) | six freeze tags, NH-81 campaign | **yes** (NH-81 running) |
 | 13 | micro-kiki | 2026-10-25 | C5 accuracy bound 0.911 (MK-23 "confirmed") | summed marginal MI (150.74 bits) used as joint MI | external review | `docs/ERRATA.md` E-02; MK-23 requalified refuted; `estimate_mi_bits` rewritten with a Ross k-NN joint estimator and H(Y) cap | n/r | **yes** (recompute `results/c5-info-bound.json`) |
 | 14 | micro-kiki | 2026-10-25 | router accuracy 70.7 % / 89.5 % | not reproducible from the repository; printed merge map did not match the code | replication | `docs/ERRATA.md` E-03; values 46.4 % / 69.6 % (`10c7b6e`) | n/r | no |
@@ -102,11 +102,11 @@ Every correction in Table 2 is a new committed text that points at the
 old one. The old text is not deleted; it receives a status line and a
 link. The rule has three consequences that the table shows.
 
-A correction can be wrong. Row 11 is a correction (PR #50) that a later
-reading found insufficient; the erratum file records the first
-correction, the finding, and the proposed second one, each dated. Had
-the first been applied in place, the second would have had nothing to
-point at.
+A correction can be wrong. Row 11 records the failure of the first fix
+(PR #50). The erratum documents the finding and the replacement in
+PR #51. [M5](../manuscript.md#51-m5-certification-failed-5060) then
+tested that replacement. The merge settled which code ran. The
+certification criterion still failed.
 
 A correction can be partial. Row 24 corrected the text and left the
 committed figure files with the old title; the erratum says so and
