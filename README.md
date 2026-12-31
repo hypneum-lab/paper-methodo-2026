@@ -55,13 +55,23 @@ used as tools, never as authors:
   the PI.
 - **Codex CLI (OpenAI, `gpt-6.1-sol` / `gpt-6-astra`)** runs
   independent review passes before a release, a pre-registration or a
-  submission; the briefs, reports and verdict tables are published next
-  to the reviewed material whenever a pass is run.
+  submission. The availability of review reports varies by case.
 
-Every scientific claim, verdict and pre-registration decision is taken
-by the PI; results are reproduced by the test suite and CI, and review
-reports are evidence, not endorsements. No model is listed as a
-co-author of a publication or as a co-author of a commit.
+The PI takes responsibility for the scientific claims, verdicts and
+preregistration decisions. The project repositories contain their own
+tests. This draft has no CI workflow that reproduces the manuscript.
+Review reports document checks and disagreements. No model is listed
+as a co-author of a publication or commit.
+
+## Checking the freeze table
+
+Run `python3 scripts/check_freeze_table.py --repos-dir /path/to/clones`
+from this directory. The script compares the tag targets and tagger
+dates in local clones with the historical entries in Table 1. It exits
+with an error on any difference. On 31 December 2026, 25 of the 28 rows
+matched. Three Dream tags pointed to different commits, with unchanged
+protocol files. See the [dated comparison](paper/sections/03-chain.md#dream-tag-targets-on-31-december-2026)
+before interpreting those differences.
 
 ## License
 

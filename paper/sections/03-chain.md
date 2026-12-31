@@ -112,6 +112,8 @@ document; digest = first eight hex characters of its SHA-256.*
 | micro-kiki | `nh81-gb300-freeze-20261031b` | `185c5d4` | 2026-10-31 | `docs/prereg/nh81-gb300/freeze-record.md` | not recorded |
 | micro-kiki | `demo-35b-gb300-freeze-20261031b` | `185c5d4` | 2026-10-31 | `docs/prereg/demo-35b-lora-gb300/freeze-record.md` | not recorded |
 
+**Update on tag targets.** See the [31 December check](#dream-tag-targets-on-31-december-2026) for the three NH-03 rows. Table 1 retains the original commit identifiers.
+
 Two observations on the table. First, the only repository where the
 SWHID is systematically written down is nerve-wml, where the launcher
 demands it (section 3.2); elsewhere the identifier was obtained or not,
@@ -365,3 +367,24 @@ And the chain is only as complete as its weakest repository: on
 2026-10-31, one repository of five has a launch guard, one has a
 systematic SWHID record, and one has a paired null. The others have the
 tags and the amendments, enforced by one person reading.
+
+### Dream tag targets on 31 December 2026
+
+The [archival register of 8 November](https://github.com/hypneum-lab/.github/blob/1e35ae1cc453d0ebd25f6ab077852ff26c624a8a/docs/prereg-l2-zenodo-2026-11-08.md)
+records the historical revision identifiers, Software Heritage identifiers
+and ZIP digests. The GitHub tags observed on 31 December resolve to the
+following commits after dereferencing. All three tagger dates still agree
+with Table 1.
+
+| Dream tag | At freeze | Observed on GitHub | Protocol file under `docs/milestones/` |
+|---|---|---|---|
+| `prereg-nh03-20261025` | `31412c9` | `3e64423` | `2026-10-25-nh03-ttt-vs-episodes.md` |
+| `prereg-nh03-sched-20261027` | `6364719` | `e1b0e1f` | `2026-10-27-nh03-schedule-ablation.md` |
+| `prereg-nh03-deferred-20261030` | `aa80d1f` | `5260aa8` | `2026-10-30-nh03-deferred-eval.md` |
+
+For each row, we compared the bytes returned by `git show REV:PATH` for
+both revisions in a clone retaining the original objects. Each protocol
+file matched exactly. The full trees differ. This check establishes neither
+why the references differ nor whether the archived runs are reproducible.
+A new clone may lack the historical objects. Keep the original identifiers
+when citing the freezes.
